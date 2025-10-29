@@ -1,0 +1,47 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #6dd5fa, #2980b9);
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+    padding-top: 40px;
+    color: white;
+  }
+
+  #wordCounterContainer {
+    width: 400px;
+    background: #fff;
+    color: #333;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    margin: 0 auto;
+   
+  }
+
+  h2 {
+    color: #ffffff;
+    margin-bottom: 25px;
+    font-size: 28px;
+  }
+
+  textarea {
+    width: 100%;
+    height: 150px;
+    font-size: 16px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: none;
+    outline: none;
+  }
+
+  p {
+    margin-top: 15px;
+    font-weight: 600;
+    font-size: 20px;
+  }
+
+  span {
+    color: #2980b9;
+  }
